@@ -1,0 +1,18 @@
+{
+  "name": "smartcoophub-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "capture-screenshots": "node tools/capture-screenshots.mjs",
+    "capture-cooperative": "node tools/capture-cooperative-only.mjs",
+    "capture-affiliate": "node tools/capture-affiliate-only.mjs",
+    "capture-member": "node tools/capture-member-only.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1",
+    "vitepress": "^1.6.3"
+  }
+}

@@ -1,0 +1,144 @@
+/**
+ * SmartCoopHub documentation brand theme
+ * Colors aligned with smartcoophub.com — amber/gold accent on dark surfaces
+ */
+
+:root {
+  --vp-c-brand-1: #f5a623;
+  --vp-c-brand-2: #e8940f;
+  --vp-c-brand-3: #d4820a;
+  --vp-c-brand-soft: rgba(245, 166, 35, 0.14);
+
+  --vp-c-bg-soft: #fafafa;
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: var(--vp-c-brand-3);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #f5a623 0%, #ffcc66 45%, #e8940f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.dark {
+  --vp-c-brand-1: #f5a623;
+  --vp-c-brand-2: #ffb84d;
+  --vp-c-brand-3: #e8940f;
+  --vp-c-brand-soft: rgba(245, 166, 35, 0.16);
+  --vp-c-bg: #0a0a0a;
+  --vp-c-bg-alt: #111111;
+  --vp-c-bg-soft: #161616;
+  --vp-c-bg-elv: #1a1a1a;
+}
+
+/* Hero logo presentation */
+.VPHero .VPImage.image-src {
+  max-width: 220px;
+  filter: drop-shadow(0 8px 24px rgba(245, 166, 35, 0.25));
+}
+
+.VPHero .name {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.VPHero .text {
+  font-weight: 700;
+}
+
+.VPHero .tagline {
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+/* Feature cards */
+.VPFeature {
+  border: 1px solid var(--vp-c-divider);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 4px 20px rgba(245, 166, 35, 0.12);
+}
+
+/* Callouts — tip/note styling */
+.custom-block.tip {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+}
+
+.custom-block.tip .custom-block-title {
+  color: var(--vp-c-brand-1);
+}
+
+/* Tables readable on home page */
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
+
+/* Details/summary FAQ blocks on home */
+.vp-doc details {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.vp-doc details[open] summary {
+  margin-bottom: 0.5rem;
+  color: var(--vp-c-brand-1);
+}
+
+/* Nav logo */
+.VPNavBarTitle .title {
+  font-weight: 700;
+}
+
+/* Footer accent */
+.VPFooter {
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+/* Screenshot frames in content pages */
+.docs-screenshot {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 1.25rem 0;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.docs-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.docs-screenshot figcaption {
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  color: var(--vp-c-text-2);
+  background: var(--vp-c-bg-soft);
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.docs-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  background: var(--vp-c-brand-1);
+  color: #000;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+}
