@@ -47,7 +47,25 @@ Add to `.vitepress/config.mts` if served under subpath:
 base: '/docs/',
 ```
 
-## Deploy to Netlify / Vercel
+## Deploy to Vercel
+
+**Root Directory must be `docs`** (Project Settings → General → Root Directory).
+
+This repo includes `docs/vercel.json`, which sets the publish folder to `.vitepress/dist` (VitePress default — not `dist`). After you push, redeploy.
+
+If you deploy from the **repository root** instead, set in Vercel Project Settings:
+
+| Setting | Value |
+|---------|--------|
+| Root Directory | `docs` |
+| Build Command | `npm run build` |
+| Output Directory | `.vitepress/dist` |
+
+Or add a root `vercel.json` with `"outputDirectory": "docs/.vitepress/dist"` and build from `docs`.
+
+**Common error:** `No Output Directory named "dist" found` — Vercel’s default is `dist`; VitePress outputs to `.vitepress/dist`. Fix the Output Directory or use `docs/vercel.json`.
+
+## Deploy to Netlify
 
 - **Base directory:** `docs`
 - **Build command:** `npm run build`
